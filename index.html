@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hub de Streamings</title>
+<meta name="description" content="Minhas assinaturas de streaming, busca em todos os serviços e as estreias de cada um.">
+<meta name="theme-color" content="#151826">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Guia de TV de bolso: busca no topo, estreias, depois as assinaturas. Uma coluna no celular. */
+:root{
+  --bg:#EEF0F5; --surface:#FFFFFF; --sunk:#E3E6EE; --ink:#151826; --muted:#5B6075; --line:#D5D9E4;
+  --accent:#2F4BD8; --accent-ink:#FFFFFF; --ok:#1F8A4C; --warn:#B76E00; --off:#8A8FA3;
+  --f-display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --f-body:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0D0F17; --surface:#161927; --sunk:#1F2333; --ink:#ECEEF5; --muted:#9CA1B6; --line:#2A2F42;
+  --accent:#7D92FF; --accent-ink:#0D0F17; --ok:#4CC27E; --warn:#E5A43B; --off:#737891; color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5}
+.wrap{max-width:1080px;margin:0 auto;padding-block:calc(20px + env(safe-area-inset-top,0px)) calc(56px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:32px}
+h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:clamp(28px,6vw,40px);font-weight:700}
+h2{font-size:22px;font-weight:700}
+h3{font-size:17px;font-weight:700}
+.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+.muted{color:var(--muted)}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+header{display:grid;gap:14px}
+.sumrow{display:flex;flex-wrap:wrap;gap:10px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;display:grid;gap:2px;min-width:0}
+.stat b{font-family:var(--f-mono);font-size:20px;font-variant-numeric:tabular-nums}
+.search{background:var(--ink);color:var(--bg);border-radius:18px;padding:18px;display:grid;gap:12px}
+.search label{font-family:var(--f-display);font-size:18px;font-weight:700}
+.search form{display:flex;gap:8px;flex-wrap:wrap}
+.search input{flex:1 1 220px;min-width:0;font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:0;background:var(--surface);color:var(--ink)}
+.btn{font:inherit;font-weight:600;border:0;border-radius:12px;padding:11px 16px;background:var(--accent);color:var(--accent-ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--line)}
+.results{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.results a{display:grid;gap:2px;background:var(--surface);color:var(--ink);text-decoration:none;border-radius:12px;padding:10px 12px}
+.results a small{color:var(--muted);font-size:12px}
+.results a.mine{box-shadow:inset 0 0 0 2px var(--accent)}
+.hint{font-size:13px;opacity:.85}
+section{display:grid;gap:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;display:grid;gap:10px;align-content:start;min-width:0}
+.card .top{display:flex;gap:10px;align-items:center}
+.badge{width:38px;height:38px;border-radius:10px;background:var(--sunk);display:grid;place-items:center;font-family:var(--f-display);font-weight:700;font-size:15px;flex:none}
+.card .name{min-width:0;flex:1}
+.pill{font-size:12px;font-weight:600;border-radius:999px;padding:3px 9px;white-space:nowrap;border:1px solid currentColor}
+.pill.ativo{color:var(--ok)} .pill.verificar{color:var(--warn)} .pill.inativo,.pill.nao{color:var(--off)}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px}
+dt{color:var(--muted)} dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.price{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.obs{font-size:13px;color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;align-items:center}
+.links a{text-decoration:none;font-weight:600}
+.edit{display:grid;gap:8px;border-top:1px dashed var(--line);padding-top:10px}
+.edit label{display:grid;gap:3px;font-size:12px;color:var(--muted)}
+.edit input,.edit select,.edit textarea,.backup textarea{font:inherit;font-size:14px;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.linkbtn{font:inherit;font-size:14px;background:none;border:0;color:var(--accent);cursor:pointer;padding:0;font-weight:600}
+.note{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:14px;display:grid;gap:6px}
+.status{font-size:13px;color:var(--muted)}
+.novs{display:grid;gap:18px}
+.novsvc{display:grid;gap:8px;min-width:0}
+.novlist{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scroll-snap-type:x proximity}
+.nov{flex:0 0 160px;scroll-snap-align:start;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;text-decoration:none;color:var(--ink);display:grid;gap:2px;align-content:start}
+.nov small{color:var(--muted);font-size:12px}
+.backup{display:grid;gap:8px}
+.backup textarea{min-height:90px;font-family:var(--f-mono);font-size:12px}
+details summary{cursor:pointer;font-weight:600;color:var(--accent)}
+footer{font-size:12px;color:var(--muted);display:grid;gap:4px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Filmes e séries · Brasil</div>
+    <h1>Hub de Streamings</h1>
+    <div class="sumrow" id="sum"></div>
+  </header>
+
+  <div class="search" role="search">
+    <label for="q">O que você quer assistir?</label>
+    <form id="f">
+      <input type="search" id="q" placeholder="Ex.: Duna, The Bear, Round 6" autocomplete="off">
+      <button class="btn" type="submit">Procurar</button>
+    </form>
+    <div class="results" id="res"></div>
+    <div class="hint">Os botões abrem a busca de cada serviço; os de borda azul são os que você assina. "Onde assistir" consulta o JustWatch, que mostra em qual serviço o título está no Brasil. No YouTube também dá para alugar ou comprar filmes.</div>
+  </div>
+
+  <section>
+    <div class="row" style="justify-content:space-between;align-items:baseline">
+      <h2>Estreias</h2>
+      <span class="status" id="novstate">Carregando…</span>
+    </div>
+    <div id="novs" class="novs"></div>
+  </section>
+
+  <section>
+    <div class="row" style="justify-content:space-between;align-items:baseline">
+      <h2>Minhas assinaturas</h2>
+      <span class="status">Toque em Editar para preencher</span>
+    </div>
+    <div class="grid" id="cards"></div>
+    <div class="note backup">
+      <span>Seus planos e valores ficam guardados só neste aparelho; não vão para a internet. Para levar para outro aparelho, copie aqui e cole lá.</span>
+      <details>
+        <summary>Copiar ou colar meus dados</summary>
+        <div class="backup" style="margin-top:8px">
+          <label for="bk" class="status">Dados deste aparelho</label>
+          <textarea id="bk" spellcheck="false"></textarea>
+          <div class="row">
+            <button type="button" class="btn ghost" id="bkcopy">Copiar</button>
+            <button type="button" class="btn ghost" id="bkload">Usar o que colei</button>
+            <span class="status" id="bkmsg"></span>
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <footer>
+    <span>Estreias: lançamentos dos últimos meses que o TMDB indica como disponíveis em cada serviço no Brasil, atualizados todo dia. Este produto usa a API do TMDB, mas não é endossado nem certificado pelo TMDB.</span>
+  </footer>
+</div>
+
+<script>
+const SVC = {
+  netflix:{n:"Netflix",ini:"N",home:"https://www.netflix.com/browse",conta:"https://www.netflix.com/account",busca:"https://www.netflix.com/search?q="},
+  disneyplus:{n:"Disney+",ini:"D+",home:"https://www.disneyplus.com",conta:"https://www.disneyplus.com/identity/manage-devices",busca:"https://www.disneyplus.com/search?q="},
+  hbomax:{n:"HBO Max",ini:"HM",home:"https://www.hbomax.com",conta:"https://www.hbomax.com",busca:null},
+  primevideo:{n:"Prime Video",ini:"PV",home:"https://www.primevideo.com",conta:"https://www.primevideo.com/settings",busca:"https://www.primevideo.com/search?phrase="},
+  paramountplus:{n:"Paramount+",ini:"P+",home:"https://www.paramountplus.com",conta:"https://www.paramountplus.com/account/",busca:null},
+  globoplay:{n:"Globoplay",ini:"G",home:"https://globoplay.globo.com",conta:"https://globoplay.globo.com",busca:"https://globoplay.globo.com/busca/?q="},
+  appletv:{n:"Apple TV+",ini:"TV",home:"https://tv.apple.com/br",conta:"https://tv.apple.com/br",busca:"https://tv.apple.com/br/search?term="},
+  clarotvmais:{n:"Claro TV+",ini:"C",home:"https://www.clarotvmais.com.br",conta:"https://minhaclaroresidencial.claro.com.br",busca:null},
+  crunchyroll:{n:"Crunchyroll",ini:"CR",home:"https://www.crunchyroll.com",conta:"https://www.crunchyroll.com",busca:"https://www.crunchyroll.com/search?q="},
+  youtube:{n:"YouTube (Premium e filmes)",ini:"YT",home:"https://www.youtube.com/feed/storefront",conta:"https://www.youtube.com/paid_memberships",busca:"https://www.youtube.com/results?search_query="}
+};
+const ORDER = Object.keys(SVC);
+const STATUS = {ativo:"Assino",verificar:"Verificar",inativo:"Cancelado",nao:"Não assino"};
+const KEY = "hub-streamings.assinaturas.v1";
+
+const el=(t,c,txt)=>{const e=document.createElement(t); if(c) e.className=c; if(txt!=null) e.textContent=txt; return e;};
+const brl=v=>typeof v==="number"&&!isNaN(v) ? v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"}) : "a preencher";
+const safe=u=>(typeof u==="string"&&u.startsWith("https://"))?u:null;
+
+function load(){ try{ const t=localStorage.getItem(KEY); const o=t?JSON.parse(t):{}; return (o&&typeof o==="object")?o:{}; }catch(e){ return {}; } }
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(data)); return true; }catch(e){ return false; } }
+let data = load();
+let novs = null;
+
+const st=id=>(data[id]&&STATUS[data[id].status])?data[id].status:"verificar";
+const mine=id=>st(id)==="ativo";
+
+function renderSum(){
+  const s=document.getElementById("sum"); s.replaceChildren();
+  const ativos=ORDER.filter(mine);
+  const comPreco=ativos.filter(id=>typeof data[id]?.preco==="number");
+  const total=comPreco.reduce((a,id)=>a+data[id].preco,0);
+  const items=[["Assino",String(ativos.length)],["A verificar",String(ORDER.filter(id=>st(id)==="verificar").length)],["Por mês (preenchido)",brl(total)]];
+  for(const [k,v] of items){const b=el("div","stat"); b.append(el("span","eyebrow",k),el("b",null,v)); s.append(b);}
+}
+
+function card(id){
+  const c=SVC[id], d=data[id]||{}, s=st(id);
+  const box=el("article","card");
+  const top=el("div","top");
+  const nm=el("div","name"); nm.append(el("h3",null,c.n)); if(d.plano) nm.append(el("div","muted",d.plano));
+  top.append(el("div","badge",c.ini), nm, el("span","pill "+s, STATUS[s])); box.append(top);
+  if(s==="ativo"||d.preco!=null||d.pagamento){
+    const dl=el("dl");
+    dl.append(el("dt",null,"Valor"), el("dd","price", d.preco===0?"R$ 0,00 (incluso)":brl(d.preco)));
+    dl.append(el("dt",null,"Pagamento"), el("dd",null, d.pagamento||"a preencher"));
+    box.append(dl);
+  }
+  if(d.obs) box.append(el("div","obs",d.obs));
+  const ln=el("div","links");
+  const a1=el("a",null,"Abrir"); a1.href=c.home; a1.target="_blank"; a1.rel="noopener";
+  const a2=el("a",null,"Conta e plano"); a2.href=c.conta; a2.target="_blank"; a2.rel="noopener";
+  const eb=el("button","linkbtn","Editar"); eb.type="button";
+  eb.onclick=()=>{ const f=box.querySelector(".edit"); if(f){f.remove();return;} box.append(editForm(id)); };
+  ln.append(a1,a2,eb); box.append(ln);
+  return box;
+}
+
+function editForm(id){
+  const d=data[id]||{}; const f=el("form","edit");
+  const fld=(lab,name,val,type)=>{const l=el("label",null,lab); const i=document.createElement(type==="area"?"textarea":"input"); if(type&&type!=="area") i.type=type; if(type==="number"){i.step="0.01";i.min="0";i.inputMode="decimal";} i.id="e-"+id+"-"+name; i.name=name; i.value=val??""; l.append(i); f.append(l);};
+  const sl=el("label",null,"Situação"); const s=document.createElement("select"); s.id="e-"+id+"-status"; s.name="status";
+  for(const [k,v] of Object.entries(STATUS)){const o=el("option",null,v); o.value=k; if(k===st(id)) o.selected=true; s.append(o);} sl.append(s); f.append(sl);
+  fld("Plano","plano",d.plano);
+  fld("Valor por mês (R$)","preco",typeof d.preco==="number"?d.preco:"","number");
+  fld("Pagamento","pagamento",d.pagamento);
+  fld("Observação","obs",d.obs,"area");
+  const r=el("div","row"); const ok=el("button","btn","Salvar"); ok.type="submit"; const no=el("button","btn ghost","Cancelar"); no.type="button";
+  r.append(ok,no); f.append(r);
+  no.onclick=()=>f.remove();
+  f.onsubmit=e=>{ e.preventDefault(); const fd=new FormData(f); const pv=String(fd.get("preco")||"").replace(",",".");
+    data[id]={status:String(fd.get("status")),plano:String(fd.get("plano")||"").trim(),preco:pv===""?null:Number(pv),pagamento:String(fd.get("pagamento")||"").trim(),obs:String(fd.get("obs")||"").trim()};
+    save(); renderAll(); };
+  return f;
+}
+
+function renderCards(){
+  const g=document.getElementById("cards"); g.replaceChildren();
+  const rank={ativo:0,verificar:1,inativo:2,nao:3};
+  [...ORDER].sort((a,b)=>rank[st(a)]-rank[st(b)]).forEach(id=>g.append(card(id)));
+}
+
+function renderResults(){
+  const q=document.getElementById("q").value.trim(); const r=document.getElementById("res"); r.replaceChildren();
+  if(!q) return; const enc=encodeURIComponent(q);
+  const j=el("a","mine"); j.href="https://www.justwatch.com/br/busca?q="+enc; j.target="_blank"; j.rel="noopener";
+  j.append(el("b",null,"Onde assistir"), el("small",null,"JustWatch: em qual serviço está")); r.append(j);
+  [...ORDER].sort((a,b)=>(mine(b)?1:0)-(mine(a)?1:0)).forEach(id=>{ const c=SVC[id];
+    const a=el("a",mine(id)?"mine":null); a.target="_blank"; a.rel="noopener"; a.href=c.busca?(c.busca+enc):c.home;
+    a.append(el("b",null,c.n), el("small",null, c.busca?"Buscar “"+q+"”":"Abre o serviço; use a busca dele")); r.append(a); });
+}
+
+function renderNovs(){
+  const box=document.getElementById("novs"), stt=document.getElementById("novstate"); box.replaceChildren();
+  const servs=(novs&&novs.servicos)||{};
+  const ids=ORDER.filter(id=>Array.isArray(servs[id]?.itens)&&servs[id].itens.length).sort((a,b)=>(mine(b)?1:0)-(mine(a)?1:0));
+  if(!ids.length){
+    stt.textContent="";
+    const n=el("div","note"); n.append(el("span",null, novs&&novs.atualizado ? "Nenhuma estreia encontrada na última coleta." : "As estreias aparecem aqui depois da primeira coleta no TMDB. Enquanto isso, abra o serviço pelo cartão dele."));
+    box.append(n); return;
+  }
+  stt.textContent = novs.atualizado ? "Atualizado em "+novs.atualizado.split("-").reverse().join("/") : "";
+  for(const id of ids){
+    const sec=el("div","novsvc"); const h=el("div","row"); h.style.justifyContent="space-between";
+    h.append(el("h3",null,SVC[id].n), el("span","status", mine(id)?"Você assina":""));
+    const ul=el("div","novlist");
+    for(const it of servs[id].itens){
+      const a=el("a","nov"); const u=safe(it.link); if(u){a.href=u;a.target="_blank";a.rel="noopener";}
+      a.append(el("b",null,String(it.titulo||"")), el("small",null,[it.tipo,it.ano].filter(Boolean).join(" · ")));
+      ul.append(a);
+    }
+    sec.append(h,ul); box.append(sec);
+  }
+}
+
+function renderAll(){ renderSum(); renderCards(); renderNovs(); renderResults(); document.getElementById("bk").value=JSON.stringify(data); }
+
+document.getElementById("f").addEventListener("submit",e=>{e.preventDefault(); renderResults();});
+document.getElementById("bkcopy").onclick=async()=>{ const t=document.getElementById("bk"); const m=document.getElementById("bkmsg");
+  try{ await navigator.clipboard.writeText(t.value); m.textContent="Copiado."; }catch(e){ t.select(); m.textContent="Selecionado: use Copiar do celular."; } };
+document.getElementById("bkload").onclick=()=>{ const m=document.getElementById("bkmsg");
+  try{ const o=JSON.parse(document.getElementById("bk").value); if(!o||typeof o!=="object"||Array.isArray(o)) throw 0;
+    const limpo={}; for(const id of ORDER) if(o[id]&&typeof o[id]==="object") limpo[id]={status:STATUS[o[id].status]?o[id].status:"verificar",plano:String(o[id].plano||""),preco:typeof o[id].preco==="number"?o[id].preco:null,pagamento:String(o[id].pagamento||""),obs:String(o[id].obs||"")};
+    data=limpo; save(); renderAll(); m.textContent="Dados carregados."; }catch(e){ m.textContent="Não reconheci esse texto. Cole exatamente o que copiou."; } };
+
+renderAll();
+fetch("data/novidades.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{novs=j; renderNovs();}).catch(()=>{document.getElementById("novstate").textContent="Não consegui carregar as estreias.";});
+</script>
+</body>
+</html>

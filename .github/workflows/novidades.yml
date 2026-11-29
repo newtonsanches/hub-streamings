@@ -1,0 +1,36 @@
+name: Novidades dos streamings
+
+# Busca as estreias no TMDB todo dia e grava data/novidades.json.
+# Precisa do segredo TMDB_TOKEN (Settings > Secrets and variables > Actions).
+# Também pode rodar na mão: Actions > "Novidades dos streamings" > Run workflow.
+on:
+  schedule:
+    - cron: "17 9 * * *"   # todo dia às 06:17 de Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Coletar no TMDB
+        env:
+          TMDB_TOKEN: ${{ secrets.TMDB_TOKEN }}
+        run: python scripts/coletar_novidades.py
+      - name: Salvar se mudou
+        run: |
+          git config user.name "hub-streamings-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/novidades.json
+          if git diff --cached --quiet; then
+            echo "Sem novidades novas."
+          else
+            git commit -m "Novidades: $(date -u +%Y-%m-%d)"
+            git push
+          fi

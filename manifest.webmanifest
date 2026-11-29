@@ -1,0 +1,10 @@
+{
+  "name": "Hub de Streamings",
+  "short_name": "Streamings",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0D0F17",
+  "theme_color": "#151826",
+  "lang": "pt-BR",
+  "icons": [{"src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]
+}
