@@ -45,6 +45,7 @@ header{display:grid;gap:14px}
 .search form{display:flex;gap:8px;flex-wrap:wrap}
 .search input{flex:1 1 220px;min-width:0;font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:0;background:var(--surface);color:var(--ink)}
 .btn{font:inherit;font-weight:600;border:0;border-radius:12px;padding:11px 16px;background:var(--accent);color:var(--accent-ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn:disabled{opacity:.45;cursor:default}
 .btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--line)}
 .results{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 .results a{display:grid;gap:2px;background:var(--surface);color:var(--ink);text-decoration:none;border-radius:12px;padding:10px 12px}
@@ -80,6 +81,20 @@ dt{color:var(--muted)} dd{margin:0;min-width:0;overflow-wrap:anywhere}
 .backup{display:grid;gap:8px}
 .backup textarea{min-height:90px;font-family:var(--f-mono);font-size:12px}
 details summary{cursor:pointer;font-weight:600;color:var(--accent)}
+/* Configuração: conectar streamings pelo Cofre */
+.setup{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px;display:grid;gap:14px}
+.setup.fechado .corpo{display:none}
+.passos{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.passo{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start}
+.passo .n{width:28px;height:28px;border-radius:50%;background:var(--sunk);display:grid;place-items:center;font-weight:700;font-size:13px}
+.passo.ok .n{background:var(--ok);color:var(--surface)}
+.lista{display:grid;gap:8px}
+.item{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--bg)}
+.item input{width:20px;height:20px;accent-color:var(--accent)}
+.item .acao{display:flex;gap:8px;align-items:center}
+.lido{font-size:13px;border-left:3px solid var(--ok);padding:6px 10px;background:color-mix(in srgb,var(--ok) 8%,var(--surface));border-radius:0 8px 8px 0}
+.lido.erro{border-color:var(--warn);background:color-mix(in srgb,var(--warn) 8%,var(--surface))}
+.pill.aguardando,.pill.sem_senha{color:var(--warn)} .pill.conectado{color:var(--ok)} .pill.desconectado{color:var(--off)}
 footer{font-size:12px;color:var(--muted);display:grid;gap:4px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -91,6 +106,28 @@ footer{font-size:12px;color:var(--muted);display:grid;gap:4px}
     <h1>Hub de Streamings</h1>
     <div class="sumrow" id="sum"></div>
   </header>
+
+  <section class="setup" id="setup">
+    <div class="row" style="justify-content:space-between">
+      <h2 id="setuptitulo">Conectar seus streamings</h2>
+      <button type="button" class="linkbtn" id="setuptoggle" hidden>Configurar</button>
+    </div>
+    <div class="corpo">
+      <ol class="passos">
+        <li class="passo ok"><span class="n">1</span><span><b>Estreias e busca já funcionam.</b> <span class="muted">Vêm do TMDB, sem precisar de conta.</span></span></li>
+        <li class="passo" id="p2"><span class="n">2</span><span><b>Entre com o Google do seu Cofre.</b> <span class="muted">O Cofre guarda as senhas no seu celular; o Hub nunca vê nenhuma. Ainda não tem? Abra <a href="https://codex-51797.web.app" target="_blank" rel="noopener">o Cofre</a>, entre com sua conta Google e instale na tela inicial.</span>
+          <div class="row" style="margin-top:8px"><button type="button" class="btn" id="entrar">Entrar com Google</button><span class="status" id="quem"></span></div></span></li>
+        <li class="passo" id="p3"><span class="n">3</span><span><b>Marque os streamings que você usa</b> e toque em "Pedir no Cofre". <span class="muted">Depois abra o Cofre, confira cada pedido e digite usuário e senha. Os pedidos valem por 1 hora.</span></span></li>
+        <li class="passo" id="p4"><span class="n">4</span><span><b>Volte aqui e toque em Vasculhar.</b> <span class="muted">O agente entra no streaming, lê plano, valor e situação e mostra aqui. Ele pede para você tocar em Liberar no Cofre.</span></span></li>
+      </ol>
+      <div class="lista" id="lista"></div>
+      <div class="row">
+        <button type="button" class="btn" id="pedir" disabled>Pedir no Cofre</button>
+        <a class="btn ghost" href="https://codex-51797.web.app" target="_blank" rel="noopener">Abrir o Cofre</a>
+        <span class="status" id="setupmsg"></span>
+      </div>
+    </div>
+  </section>
 
   <div class="search" role="search">
     <label for="q">O que você quer assistir?</label>
@@ -138,6 +175,9 @@ footer{font-size:12px;color:var(--muted);display:grid;gap:4px}
   </footer>
 </div>
 
+<script src="https://codex-51797.web.app/__/firebase/10.12.2/firebase-app-compat.js"></script>
+<script src="https://codex-51797.web.app/__/firebase/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://codex-51797.web.app/__/firebase/init.js"></script>
 <script>
 const SVC = {
   netflix:{n:"Netflix",ini:"N",home:"https://www.netflix.com/browse",conta:"https://www.netflix.com/account",busca:"https://www.netflix.com/search?q="},
@@ -189,6 +229,14 @@ function card(id){
     box.append(dl);
   }
   if(d.obs) box.append(el("div","obs",d.obs));
+  const ag=cofreEstado&&cofreEstado[id];
+  if(ag&&ag.varredura){
+    const c=ag.conta, v=ag.varredura;
+    const txt = v.estado==="rodando" ? "Agente vasculhando agora… toque em Liberar no Cofre quando pedir."
+      : v.estado==="erro" ? "Agente não conseguiu ler: "+(v.mensagem||"sem detalhes")
+      : c ? "Lido pelo agente: "+[c.plano, typeof c.preco==="number"?brl(c.preco)+"/mês":null, c.situacao].filter(Boolean).join(" · ")+(c.lidoEm?" ("+new Date(c.lidoEm).toLocaleDateString("pt-BR")+")":"") : "";
+    if(txt) box.append(el("div","lido"+(v.estado==="erro"?" erro":""),txt));
+  }
   const ln=el("div","links");
   const a1=el("a",null,"Abrir"); a1.href=c.home; a1.target="_blank"; a1.rel="noopener";
   const a2=el("a",null,"Conta e plano"); a2.href=c.conta; a2.target="_blank"; a2.rel="noopener";
@@ -265,7 +313,79 @@ document.getElementById("bkload").onclick=()=>{ const m=document.getElementById(
     const limpo={}; for(const id of ORDER) if(o[id]&&typeof o[id]==="object") limpo[id]={status:STATUS[o[id].status]?o[id].status:"verificar",plano:String(o[id].plano||""),preco:typeof o[id].preco==="number"?o[id].preco:null,pagamento:String(o[id].pagamento||""),obs:String(o[id].obs||"")};
     data=limpo; save(); renderAll(); m.textContent="Dados carregados."; }catch(e){ m.textContent="Não reconheci esse texto. Cole exatamente o que copiou."; } };
 
+// ---------- Cofre: login Google, estado, pedidos e varredura ----------
+const COFRE="https://codex-51797.web.app";
+const SETUP_KEY="hub-streamings.setup.v1";
+let cofreEstado=null, usuario=null, marcados=new Set();
+const SIT={desconectado:"Não conectado",aguardando:"Pedido no Cofre",sem_senha:"Falta a senha",conectado:"Conectado"};
+const fb=()=>window.firebase&&window.firebase.apps&&window.firebase.apps.length?window.firebase:null;
+async function api(m,p,body){
+  const f=fb(); const u=f&&f.auth().currentUser; if(!u) throw new Error("login");
+  const r=await fetch(COFRE+p,{method:m,headers:{authorization:"Bearer "+await u.getIdToken(),...(body?{"content-type":"application/json"}:{})},body:body?JSON.stringify(body):undefined});
+  const j=await r.json().catch(()=>({})); if(!r.ok){const e=new Error(j.erro||("HTTP "+r.status)); e.status=r.status; throw e;} return j;
+}
+function setupFeito(){ try{return localStorage.getItem(SETUP_KEY)==="1";}catch(e){return false;} }
+function renderSetup(){
+  const sec=document.getElementById("setup"), lista=document.getElementById("lista"), msg=document.getElementById("setupmsg");
+  document.getElementById("quem").textContent = usuario ? "Conectado como "+(usuario.email||"") : "";
+  document.getElementById("entrar").hidden=!!usuario;
+  document.getElementById("p2").classList.toggle("ok",!!usuario);
+  const est=cofreEstado||{};
+  const algum=Object.values(est).some(s=>s.situacao!=="desconectado");
+  document.getElementById("p3").classList.toggle("ok",algum);
+  document.getElementById("p4").classList.toggle("ok",Object.values(est).some(s=>s.varredura&&s.varredura.estado==="ok"));
+  lista.replaceChildren();
+  for(const id of ORDER){ const c=SVC[id], s=est[id]; const sit=s?s.situacao:"desconectado";
+    const it=el("label","item"); const cb=document.createElement("input"); cb.type="checkbox"; cb.id="ck-"+id;
+    cb.checked=marcados.has(id)||sit!=="desconectado"; cb.disabled=!usuario||sit!=="desconectado";
+    cb.onchange=()=>{ cb.checked?marcados.add(id):marcados.delete(id); document.getElementById("pedir").disabled=!marcados.size; };
+    const nm=el("span"); nm.append(el("b",null,c.n)); if(s&&s.pedido) nm.append(el("div","status","Pedido aberto até "+new Date(s.pedido.expiraEm).toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"})));
+    const ac=el("span","acao"); ac.append(el("span","pill "+(usuario?sit:"desconectado"), usuario?SIT[sit]:"—"));
+    if(sit==="conectado"){ const b=el("button","btn ghost","Vasculhar"); b.type="button"; b.style.padding="6px 10px";
+      b.onclick=async e=>{ e.preventDefault(); b.disabled=true; msg.textContent="Chamando o agente…";
+        try{ const r=await api("POST","/hub/vasculhar",{site:id}); msg.textContent="Agente a caminho. Abra o Cofre e toque em Liberar quando aparecer o pedido de "+c.n+"."; await atualizarCofre(); }
+        catch(err){ msg.textContent= err.status===429?"Espere 2 minutos entre uma varredura e outra.": err.message==="nao_configurado"?"O agente ainda não foi ligado no Cofre (falta o token da rotina).":"Não consegui chamar o agente ("+err.message+")."; b.disabled=false; } };
+      ac.append(b); }
+    it.append(cb,nm,ac); lista.append(it);
+  }
+  document.getElementById("pedir").disabled=!usuario||!marcados.size;
+  const feito=setupFeito()&&usuario;
+  sec.classList.toggle("fechado",!!feito&&!sec.dataset.aberto);
+  document.getElementById("setuptoggle").hidden=!feito;
+  document.getElementById("setuptitulo").textContent = feito ? "Streamings conectados: "+Object.values(est).filter(s=>s.situacao==="conectado").length : "Conectar seus streamings";
+}
+async function atualizarCofre(){
+  if(!usuario) return;
+  try{ const j=await api("GET","/hub/estado"); cofreEstado=j.servicos;
+    for(const [id,s] of Object.entries(cofreEstado)){ if(s.conta&&s.conta.situacao){ const d=data[id]||{}; data[id]={...d,status:s.conta.situacao==="ativo"?"ativo":"inativo",plano:s.conta.plano||d.plano||"",preco:typeof s.conta.preco==="number"?s.conta.preco:(d.preco??null)}; } }
+    save(); if(Object.values(cofreEstado).some(s=>s.situacao!=="desconectado")) try{localStorage.setItem(SETUP_KEY,"1");}catch(e){}
+  }catch(e){ document.getElementById("setupmsg").textContent = e.status===403 ? "Esta conta Google não tem acesso a um Cofre." : "Não consegui falar com o Cofre agora."; }
+  renderAll();
+}
+document.getElementById("setuptoggle").onclick=()=>{ const s=document.getElementById("setup"); s.dataset.aberto=s.dataset.aberto?"":"1"; renderSetup(); };
+document.getElementById("entrar").onclick=async()=>{
+  const f=fb(); const m=document.getElementById("setupmsg");
+  if(!f){ m.textContent="Não consegui carregar o login do Cofre. Recarregue a página."; return; }
+  const prov=new f.auth.GoogleAuthProvider(); prov.setCustomParameters({prompt:"select_account"});
+  try{ await f.auth().signInWithPopup(prov); }catch(e){ m.textContent = e&&e.code==="auth/unauthorized-domain" ? "O Cofre ainda não liberou o login neste endereço." : "Login não concluído ("+(e&&e.code||"erro")+")."; }
+};
+document.getElementById("pedir").onclick=async()=>{
+  const m=document.getElementById("setupmsg"), b=document.getElementById("pedir"); b.disabled=true; m.textContent="Criando os pedidos…";
+  try{ const r=await api("POST","/hub/conectar",{sites:[...marcados]}); marcados.clear();
+    m.textContent = r.criados.length ? r.criados.length+" pedido(s) criado(s). Abra o Cofre, confira e digite usuário e senha de cada um." : "Nada novo para pedir.";
+    try{localStorage.setItem(SETUP_KEY,"1");}catch(e){} await atualizarCofre();
+  }catch(e){ m.textContent="Não consegui criar os pedidos ("+e.message+")."; b.disabled=false; }
+};
+const _renderAll=renderAll; renderAll=function(){ _renderAll(); renderSetup(); };
+function iniciarCofre(){
+  const f=fb(); if(!f){ renderSetup(); return; }
+  f.auth().onAuthStateChanged(u=>{ usuario=u; renderSetup(); atualizarCofre(); });
+  setInterval(()=>{ if(usuario&&document.visibilityState==="visible") atualizarCofre(); },20000);
+  document.addEventListener("visibilitychange",()=>{ if(document.visibilityState==="visible") atualizarCofre(); });
+}
+
 renderAll();
+iniciarCofre();
 fetch("data/novidades.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{novs=j; renderNovs();}).catch(()=>{document.getElementById("novstate").textContent="Não consegui carregar as estreias.";});
 </script>
 </body>
