@@ -293,7 +293,7 @@
      "tipo": "Filme",
      "data": "2026-11-26",
      "ano": "2026",
-     "popularidade": 15.6842,
+     "popularidade": 15.5183,
      "link": "https://www.themoviedb.org/movie/1715686"
     },
     {
@@ -337,6 +337,14 @@
      "link": "https://www.themoviedb.org/tv/289324"
     },
     {
+     "titulo": "Um Desejo de Natal em Walt Disney World",
+     "tipo": "Filme",
+     "data": "2026-11-28",
+     "ano": "2026",
+     "popularidade": 12.7381,
+     "link": "https://www.themoviedb.org/movie/1594516"
+    },
+    {
      "titulo": "Estilhaços",
      "tipo": "Série",
      "data": "2026-08-05",
@@ -375,14 +383,6 @@
      "ano": "2026",
      "popularidade": 5.7839,
      "link": "https://www.themoviedb.org/tv/325755"
-    },
-    {
-     "titulo": "A Família Radical em Clima de Natal",
-     "tipo": "Filme",
-     "data": "2026-11-14",
-     "ano": "2026",
-     "popularidade": 5.5017,
-     "link": "https://www.themoviedb.org/movie/1716604"
     }
    ]
   },
@@ -396,7 +396,7 @@
      "tipo": "Filme",
      "data": "2026-10-31",
      "ano": "2026",
-     "popularidade": 78.0149,
+     "popularidade": 62.5395,
      "link": "https://www.themoviedb.org/movie/1813355"
     },
     {
@@ -412,7 +412,7 @@
      "tipo": "Filme",
      "data": "2026-08-12",
      "ano": "2026",
-     "popularidade": 51.3825,
+     "popularidade": 47.7821,
      "link": "https://www.themoviedb.org/movie/1101383"
     },
     {
@@ -420,7 +420,7 @@
      "tipo": "Filme",
      "data": "2026-08-19",
      "ano": "2026",
-     "popularidade": 49.7625,
+     "popularidade": 44.7181,
      "link": "https://www.themoviedb.org/movie/1291595"
     },
     {
@@ -472,14 +472,6 @@
      "link": "https://www.themoviedb.org/tv/339697"
     },
     {
-     "titulo": "Devorador",
-     "tipo": "Filme",
-     "data": "2026-08-06",
-     "ano": "2026",
-     "popularidade": 8.4356,
-     "link": "https://www.themoviedb.org/movie/1128204"
-    },
-    {
      "titulo": "Youth",
      "tipo": "Série",
      "data": "2026-09-21",
@@ -494,6 +486,14 @@
      "ano": "2026",
      "popularidade": 6.7788,
      "link": "https://www.themoviedb.org/tv/279185"
+    },
+    {
+     "titulo": "Devorador",
+     "tipo": "Filme",
+     "data": "2026-08-06",
+     "ano": "2026",
+     "popularidade": 6.3333,
+     "link": "https://www.themoviedb.org/movie/1128204"
     },
     {
      "titulo": "Colisão",
@@ -531,8 +531,16 @@
      "tipo": "Filme",
      "data": "2026-09-03",
      "ano": "2026",
-     "popularidade": 7.9367,
+     "popularidade": 7.1765,
      "link": "https://www.themoviedb.org/movie/1506560"
+    },
+    {
+     "titulo": "Feliz Natal, Sr. Plankton",
+     "tipo": "Filme",
+     "data": "2026-11-26",
+     "ano": "2026",
+     "popularidade": 5.9935,
+     "link": "https://www.themoviedb.org/movie/1723884"
     },
     {
      "titulo": "Golden Axe",
@@ -551,19 +559,19 @@
      "link": "https://www.themoviedb.org/tv/334470"
     },
     {
-     "titulo": "Feliz Natal, Sr. Plankton",
+     "titulo": "O Show da JLO",
      "tipo": "Filme",
      "data": "2026-11-26",
      "ano": "2026",
-     "popularidade": 3.892,
-     "link": "https://www.themoviedb.org/movie/1723884"
+     "popularidade": 3.4331,
+     "link": "https://www.themoviedb.org/movie/1773727"
     },
     {
      "titulo": "Em Rota de Fuga",
      "tipo": "Filme",
      "data": "2026-09-11",
      "ano": "2026",
-     "popularidade": 3.3798,
+     "popularidade": 3.3568,
      "link": "https://www.themoviedb.org/movie/1378742"
     },
     {
@@ -573,14 +581,6 @@
      "ano": "2026",
      "popularidade": 3.2919,
      "link": "https://www.themoviedb.org/tv/330912"
-    },
-    {
-     "titulo": "O Show da JLO",
-     "tipo": "Filme",
-     "data": "2026-11-26",
-     "ano": "2026",
-     "popularidade": 3.167,
-     "link": "https://www.themoviedb.org/movie/1773727"
     },
     {
      "titulo": "Route 187",
@@ -619,7 +619,7 @@
      "tipo": "Filme",
      "data": "2026-10-21",
      "ano": "2026",
-     "popularidade": 1.4584,
+     "popularidade": 1.2735,
      "link": "https://www.themoviedb.org/movie/1480856"
     },
     {
@@ -627,7 +627,7 @@
      "tipo": "Filme",
      "data": "2026-09-17",
      "ano": "2026",
-     "popularidade": 1.1361,
+     "popularidade": 1.1136,
      "link": "https://www.themoviedb.org/movie/1400119"
     },
     {
@@ -726,14 +726,6 @@
      "link": "https://www.themoviedb.org/tv/339775"
     },
     {
-     "titulo": "Voltei na Foto",
-     "tipo": "Filme",
-     "data": "2026-08-08",
-     "ano": "2026",
-     "popularidade": 0.786,
-     "link": "https://www.themoviedb.org/movie/1517794"
-    },
-    {
      "titulo": "Amor Sob Vigilância",
      "tipo": "Série",
      "data": "2026-09-15",
@@ -754,7 +746,7 @@
      "tipo": "Filme",
      "data": "2026-09-25",
      "ano": "2026",
-     "popularidade": 0.6334,
+     "popularidade": 0.6627,
      "link": "https://www.themoviedb.org/movie/1773619"
     },
     {
@@ -764,6 +756,14 @@
      "ano": "2026",
      "popularidade": 0.6193,
      "link": "https://www.themoviedb.org/tv/339768"
+    },
+    {
+     "titulo": "Voltei na Foto",
+     "tipo": "Filme",
+     "data": "2026-08-08",
+     "ano": "2026",
+     "popularidade": 0.6002,
+     "link": "https://www.themoviedb.org/movie/1517794"
     }
    ]
   },
@@ -777,7 +777,7 @@
      "tipo": "Filme",
      "data": "2026-11-24",
      "ano": "2026",
-     "popularidade": 87.519,
+     "popularidade": 95.7545,
      "link": "https://www.themoviedb.org/movie/1280115"
     },
     {
@@ -801,16 +801,8 @@
      "tipo": "Filme",
      "data": "2026-10-05",
      "ano": "2026",
-     "popularidade": 32.4469,
+     "popularidade": 29.2718,
      "link": "https://www.themoviedb.org/movie/1148365"
-    },
-    {
-     "titulo": "Snoopy Apresenta: 12 Dias do Beagle",
-     "tipo": "Filme",
-     "data": "2026-11-12",
-     "ano": "2026",
-     "popularidade": 20.4724,
-     "link": "https://www.themoviedb.org/movie/1780407"
     },
     {
      "titulo": "Brothers",
@@ -821,19 +813,19 @@
      "link": "https://www.themoviedb.org/tv/250203"
     },
     {
-     "titulo": "A Arte de Ser Heumann",
+     "titulo": "Snoopy Apresenta: 12 Dias do Beagle",
      "tipo": "Filme",
-     "data": "2026-11-06",
+     "data": "2026-11-12",
      "ano": "2026",
-     "popularidade": 13.9649,
-     "link": "https://www.themoviedb.org/movie/1050981"
+     "popularidade": 16.4645,
+     "link": "https://www.themoviedb.org/movie/1780407"
     },
     {
      "titulo": "Tenzing",
      "tipo": "Filme",
      "data": "2026-10-09",
      "ano": "2026",
-     "popularidade": 11.9081,
+     "popularidade": 11.4525,
      "link": "https://www.themoviedb.org/movie/1288069"
     },
     {
@@ -841,8 +833,16 @@
      "tipo": "Filme",
      "data": "2026-09-03",
      "ano": "2026",
-     "popularidade": 10.9672,
+     "popularidade": 11.0251,
      "link": "https://www.themoviedb.org/movie/1137844"
+    },
+    {
+     "titulo": "A Arte de Ser Heumann",
+     "tipo": "Filme",
+     "data": "2026-11-06",
+     "ano": "2026",
+     "popularidade": 10.1422,
+     "link": "https://www.themoviedb.org/movie/1050981"
     },
     {
      "titulo": "Desaparecida",
@@ -873,7 +873,7 @@
      "tipo": "Filme",
      "data": "2026-10-02",
      "ano": "2026",
-     "popularidade": 2.3375,
+     "popularidade": 2.3511,
      "link": "https://www.themoviedb.org/movie/1596303"
     }
    ]
