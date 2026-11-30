@@ -388,7 +388,6 @@
   },
   "hbomax": {
    "provedores": [
-    "HBO Max Amazon Channel",
     "HBO Max"
    ],
    "itens": [
@@ -397,7 +396,7 @@
      "tipo": "Filme",
      "data": "2026-10-31",
      "ano": "2026",
-     "popularidade": 62.5395,
+     "popularidade": 78.0149,
      "link": "https://www.themoviedb.org/movie/1813355"
     },
     {
@@ -413,7 +412,7 @@
      "tipo": "Filme",
      "data": "2026-08-12",
      "ano": "2026",
-     "popularidade": 47.7821,
+     "popularidade": 51.3825,
      "link": "https://www.themoviedb.org/movie/1101383"
     },
     {
@@ -421,7 +420,7 @@
      "tipo": "Filme",
      "data": "2026-08-19",
      "ano": "2026",
-     "popularidade": 44.7181,
+     "popularidade": 49.7625,
      "link": "https://www.themoviedb.org/movie/1291595"
     },
     {
@@ -465,20 +464,20 @@
      "link": "https://www.themoviedb.org/tv/305245"
     },
     {
-     "titulo": "Valentín: La muerte del Gallo de Oro",
-     "tipo": "Série",
-     "data": "2026-11-12",
-     "ano": "2026",
-     "popularidade": 9.5193,
-     "link": "https://www.themoviedb.org/tv/341769"
-    },
-    {
      "titulo": "Melania Rea",
      "tipo": "Série",
      "data": "2026-11-06",
      "ano": "2026",
      "popularidade": 9.0702,
      "link": "https://www.themoviedb.org/tv/339697"
+    },
+    {
+     "titulo": "Devorador",
+     "tipo": "Filme",
+     "data": "2026-08-06",
+     "ano": "2026",
+     "popularidade": 8.4356,
+     "link": "https://www.themoviedb.org/movie/1128204"
     },
     {
      "titulo": "Youth",
@@ -497,20 +496,20 @@
      "link": "https://www.themoviedb.org/tv/279185"
     },
     {
-     "titulo": "Devorador",
-     "tipo": "Filme",
-     "data": "2026-08-06",
-     "ano": "2026",
-     "popularidade": 6.3333,
-     "link": "https://www.themoviedb.org/movie/1128204"
-    },
-    {
      "titulo": "Colisão",
      "tipo": "Série",
      "data": "2026-09-07",
      "ano": "2026",
      "popularidade": 5.5319,
      "link": "https://www.themoviedb.org/tv/331033"
+    },
+    {
+     "titulo": "A Herança de Hope Hill",
+     "tipo": "Série",
+     "data": "2026-08-06",
+     "ano": "2026",
+     "popularidade": 4.9698,
+     "link": "https://www.themoviedb.org/tv/279089"
     }
    ]
   },
@@ -765,6 +764,117 @@
      "ano": "2026",
      "popularidade": 0.6193,
      "link": "https://www.themoviedb.org/tv/339768"
+    }
+   ]
+  },
+  "appletv": {
+   "provedores": [
+    "Apple TV"
+   ],
+   "itens": [
+    {
+     "titulo": "O Pequeno Guerreiro",
+     "tipo": "Filme",
+     "data": "2026-11-24",
+     "ano": "2026",
+     "popularidade": 87.519,
+     "link": "https://www.themoviedb.org/movie/1280115"
+    },
+    {
+     "titulo": "Noturno",
+     "tipo": "Série",
+     "data": "2026-10-29",
+     "ano": "2026",
+     "popularidade": 57.7107,
+     "link": "https://www.themoviedb.org/tv/292741"
+    },
+    {
+     "titulo": "12 12 12",
+     "tipo": "Série",
+     "data": "2026-11-12",
+     "ano": "2026",
+     "popularidade": 45.2466,
+     "link": "https://www.themoviedb.org/tv/254630"
+    },
+    {
+     "titulo": "Matchbox - O Filme",
+     "tipo": "Filme",
+     "data": "2026-10-05",
+     "ano": "2026",
+     "popularidade": 32.4469,
+     "link": "https://www.themoviedb.org/movie/1148365"
+    },
+    {
+     "titulo": "Snoopy Apresenta: 12 Dias do Beagle",
+     "tipo": "Filme",
+     "data": "2026-11-12",
+     "ano": "2026",
+     "popularidade": 20.4724,
+     "link": "https://www.themoviedb.org/movie/1780407"
+    },
+    {
+     "titulo": "Brothers",
+     "tipo": "Série",
+     "data": "2026-09-22",
+     "ano": "2026",
+     "popularidade": 17.4959,
+     "link": "https://www.themoviedb.org/tv/250203"
+    },
+    {
+     "titulo": "A Arte de Ser Heumann",
+     "tipo": "Filme",
+     "data": "2026-11-06",
+     "ano": "2026",
+     "popularidade": 13.9649,
+     "link": "https://www.themoviedb.org/movie/1050981"
+    },
+    {
+     "titulo": "Tenzing",
+     "tipo": "Filme",
+     "data": "2026-10-09",
+     "ano": "2026",
+     "popularidade": 11.9081,
+     "link": "https://www.themoviedb.org/movie/1288069"
+    },
+    {
+     "titulo": "Mayday",
+     "tipo": "Filme",
+     "data": "2026-09-03",
+     "ano": "2026",
+     "popularidade": 10.9672,
+     "link": "https://www.themoviedb.org/movie/1137844"
+    },
+    {
+     "titulo": "Desaparecida",
+     "tipo": "Série",
+     "data": "2026-09-09",
+     "ano": "2026",
+     "popularidade": 8.3055,
+     "link": "https://www.themoviedb.org/tv/258230"
+    },
+    {
+     "titulo": "Awkwafina - A Cozinheira Improvável",
+     "tipo": "Série",
+     "data": "2026-11-06",
+     "ano": "2026",
+     "popularidade": 4.7912,
+     "link": "https://www.themoviedb.org/tv/306179"
+    },
+    {
+     "titulo": "A Dinastia - UConn Huskies",
+     "tipo": "Série",
+     "data": "2026-08-20",
+     "ano": "2026",
+     "popularidade": 3.6754,
+     "link": "https://www.themoviedb.org/tv/294722"
+    },
+    {
+     "titulo": "K2 - O Desafio Final",
+     "tipo": "Filme",
+     "data": "2026-10-02",
+     "ano": "2026",
+     "popularidade": 2.3375,
+     "link": "https://www.themoviedb.org/movie/1596303"
     }
    ]
   },
