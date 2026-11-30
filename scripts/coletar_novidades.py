@@ -26,13 +26,13 @@ SERVICOS = {
     "netflix": [r"^netflix"],
     "primevideo": [r"^amazon prime video$", r"^amazon prime video with ads$"],
     "disneyplus": [r"^disney plus$", r"^disney\+$"],
-    "hbomax": [r"^max$", r"^hbo max$", r"^hbo max amazon channel$"],
+    "hbomax": [r"^max$", r"^hbo max$"],
     "paramountplus": [r"^paramount plus$", r"^paramount\+$"],
     "globoplay": [r"^globoplay$"],
-    "appletv": [r"^apple tv\+$", r"^apple tv plus$"],
+    "appletv": [r"^apple tv(\+| plus)?$"],
     "clarotvmais": [r"^claro tv\+?$", r"^claro video$"],
     "crunchyroll": [r"^crunchyroll$"],
-    "youtube": [r"^youtube$", r"^google play movies$"],
+    "youtube": [r"^youtube$", r"^youtube premium$", r"^google play movies$", r"^google tv$"],
 }
 # YouTube e Google Play vendem/alugam; os outros são por assinatura.
 MONETIZACAO = {"youtube": "rent|buy"}
@@ -100,6 +100,8 @@ def main():
         sys.exit("Falta o segredo TMDB_TOKEN.")
     hoje = dt.date.today()
     todos = provedores()
+    parecidos = sorted(nome for _, nome in todos.values() if re.search(r"apple|youtube|google", nome, re.I))
+    print("Provedores Apple/YouTube/Google no TMDB:", ", ".join(parecidos) or "nenhum")
     saida = {"atualizado": hoje.isoformat(), "fonte": "TMDB (onde assistir: JustWatch)", "dias": DIAS, "servicos": {}}
     for servico, padroes in SERVICOS.items():
         ids = ids_do_servico(padroes, todos)
