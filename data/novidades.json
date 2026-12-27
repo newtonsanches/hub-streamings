@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26",
+ "atualizado": "2026-12-27",
  "fonte": "TMDB (onde assistir: JustWatch)",
  "dias": 120,
  "servicos": {
@@ -14,7 +14,7 @@
      "tipo": "Filme",
      "data": "2026-12-23",
      "ano": "2026",
-     "popularidade": 248.7364,
+     "popularidade": 297.1181,
      "link": "https://www.themoviedb.org/movie/1620334"
     },
     {
@@ -22,7 +22,7 @@
      "tipo": "Filme",
      "data": "2026-11-24",
      "ano": "2026",
-     "popularidade": 196.8853,
+     "popularidade": 221.3184,
      "link": "https://www.themoviedb.org/movie/1457866"
     },
     {
@@ -30,7 +30,7 @@
      "tipo": "Filme",
      "data": "2026-12-02",
      "ano": "2026",
-     "popularidade": 179.6299,
+     "popularidade": 168.2113,
      "link": "https://www.themoviedb.org/movie/940009"
     },
     {
@@ -38,7 +38,7 @@
      "tipo": "Filme",
      "data": "2026-12-11",
      "ano": "2026",
-     "popularidade": 152.2808,
+     "popularidade": 144.0735,
      "link": "https://www.themoviedb.org/movie/1623160"
     },
     {
@@ -46,87 +46,87 @@
      "tipo": "Série",
      "data": "2026-12-11",
      "ano": "2026",
-     "popularidade": 95.3405,
+     "popularidade": 108.8892,
      "link": "https://www.themoviedb.org/tv/256726"
-    },
-    {
-     "titulo": "Dia Ruim",
-     "tipo": "Filme",
-     "data": "2026-12-11",
-     "ano": "2026",
-     "popularidade": 52.8099,
-     "link": "https://www.themoviedb.org/movie/1515392"
     },
     {
      "titulo": "O Corpo",
      "tipo": "Série",
      "data": "2026-11-11",
      "ano": "2026",
-     "popularidade": 51.6791,
+     "popularidade": 55.085,
      "link": "https://www.themoviedb.org/tv/291507"
-    },
-    {
-     "titulo": "Uma Pitada de Açúcar",
-     "tipo": "Filme",
-     "data": "2026-12-16",
-     "ano": "2026",
-     "popularidade": 42.9374,
-     "link": "https://www.themoviedb.org/movie/1559982"
     },
     {
      "titulo": "Missão Cruzada 2",
      "tipo": "Filme",
      "data": "2026-12-25",
      "ano": "2026",
-     "popularidade": 39.99,
+     "popularidade": 54.6216,
      "link": "https://www.themoviedb.org/movie/1579433"
+    },
+    {
+     "titulo": "Dia Ruim",
+     "tipo": "Filme",
+     "data": "2026-12-11",
+     "ano": "2026",
+     "popularidade": 48.8439,
+     "link": "https://www.themoviedb.org/movie/1515392"
+    },
+    {
+     "titulo": "Uma Pitada de Açúcar",
+     "tipo": "Filme",
+     "data": "2026-12-16",
+     "ano": "2026",
+     "popularidade": 47.7755,
+     "link": "https://www.themoviedb.org/movie/1559982"
     },
     {
      "titulo": "O Cinema por Philomena Cunk",
      "tipo": "Série",
      "data": "2026-11-12",
      "ano": "2026",
-     "popularidade": 37.2035,
+     "popularidade": 40.4175,
      "link": "https://www.themoviedb.org/tv/335981"
-    },
-    {
-     "titulo": "Roubo pelos Mares 2",
-     "tipo": "Filme",
-     "data": "2026-12-16",
-     "ano": "2026",
-     "popularidade": 35.7361,
-     "link": "https://www.themoviedb.org/movie/1417487"
-    },
-    {
-     "titulo": "Rauls",
-     "tipo": "Série",
-     "data": "2026-12-09",
-     "ano": "2026",
-     "popularidade": 33.5765,
-     "link": "https://www.themoviedb.org/tv/336108"
     },
     {
      "titulo": "Dragon Ball Super: Beerus",
      "tipo": "Série",
      "data": "2026-10-11",
      "ano": "2026",
-     "popularidade": 33.4041,
+     "popularidade": 34.8445,
      "link": "https://www.themoviedb.org/tv/312359"
     },
     {
-     "titulo": "Scene",
+     "titulo": "ఆకాశం లో ఒక తార",
      "tipo": "Filme",
-     "data": "2026-11-05",
+     "data": "2026-11-20",
      "ano": "2026",
-     "popularidade": 31.9224,
-     "link": "https://www.themoviedb.org/movie/1402181"
+     "popularidade": 33.6434,
+     "link": "https://www.themoviedb.org/movie/1322273"
+    },
+    {
+     "titulo": "Rauls",
+     "tipo": "Série",
+     "data": "2026-12-09",
+     "ano": "2026",
+     "popularidade": 33.6144,
+     "link": "https://www.themoviedb.org/tv/336108"
+    },
+    {
+     "titulo": "Roubo pelos Mares 2",
+     "tipo": "Filme",
+     "data": "2026-12-16",
+     "ano": "2026",
+     "popularidade": 33.295,
+     "link": "https://www.themoviedb.org/movie/1417487"
     },
     {
      "titulo": "Protegendo Estrelas",
      "tipo": "Filme",
      "data": "2026-11-18",
      "ano": "2026",
-     "popularidade": 31.1031,
+     "popularidade": 32.0569,
      "link": "https://www.themoviedb.org/movie/1551025"
     }
    ]
@@ -142,7 +142,7 @@
      "tipo": "Filme",
      "data": "2026-12-02",
      "ano": "2026",
-     "popularidade": 58.0212,
+     "popularidade": 57.5762,
      "link": "https://www.themoviedb.org/movie/1137888"
     },
     {
@@ -150,7 +150,7 @@
      "tipo": "Série",
      "data": "2026-12-05",
      "ano": "2026",
-     "popularidade": 35.7939,
+     "popularidade": 45.7569,
      "link": "https://www.themoviedb.org/tv/258862"
     },
     {
@@ -158,7 +158,7 @@
      "tipo": "Série",
      "data": "2026-10-19",
      "ano": "2026",
-     "popularidade": 34.6649,
+     "popularidade": 36.9,
      "link": "https://www.themoviedb.org/tv/303745"
     },
     {
@@ -166,31 +166,31 @@
      "tipo": "Série",
      "data": "2026-11-24",
      "ano": "2026",
-     "popularidade": 34.5773,
+     "popularidade": 35.8589,
      "link": "https://www.themoviedb.org/tv/171802"
-    },
-    {
-     "titulo": "Três Horas Para Viver",
-     "tipo": "Filme",
-     "data": "2026-09-07",
-     "ano": "2026",
-     "popularidade": 33.449,
-     "link": "https://www.themoviedb.org/movie/1377237"
     },
     {
      "titulo": "Verity",
      "tipo": "Filme",
      "data": "2026-09-30",
      "ano": "2026",
-     "popularidade": 31.4475,
+     "popularidade": 35.1449,
      "link": "https://www.themoviedb.org/movie/1283515"
+    },
+    {
+     "titulo": "Três Horas Para Viver",
+     "tipo": "Filme",
+     "data": "2026-09-07",
+     "ano": "2026",
+     "popularidade": 33.6165,
+     "link": "https://www.themoviedb.org/movie/1377237"
     },
     {
      "titulo": "Carrie, a Estranha",
      "tipo": "Série",
      "data": "2026-10-07",
      "ano": "2026",
-     "popularidade": 25.9082,
+     "popularidade": 27.379,
      "link": "https://www.themoviedb.org/tv/288673"
     },
     {
@@ -198,7 +198,7 @@
      "tipo": "Série",
      "data": "2026-11-06",
      "ano": "2026",
-     "popularidade": 25.8527,
+     "popularidade": 25.7287,
      "link": "https://www.themoviedb.org/tv/303044"
     },
     {
@@ -206,7 +206,7 @@
      "tipo": "Filme",
      "data": "2026-11-11",
      "ano": "2026",
-     "popularidade": 18.7533,
+     "popularidade": 22.0629,
      "link": "https://www.themoviedb.org/movie/1611767"
     },
     {
@@ -214,7 +214,7 @@
      "tipo": "Filme",
      "data": "2026-10-29",
      "ano": "2026",
-     "popularidade": 18.2067,
+     "popularidade": 21.565,
      "link": "https://www.themoviedb.org/movie/1294189"
     },
     {
@@ -222,7 +222,7 @@
      "tipo": "Série",
      "data": "2026-11-25",
      "ano": "2026",
-     "popularidade": 16.521,
+     "popularidade": 17.0283,
      "link": "https://www.themoviedb.org/tv/310209"
     },
     {
@@ -230,31 +230,31 @@
      "tipo": "Série",
      "data": "2026-09-16",
      "ano": "2026",
-     "popularidade": 15.3925,
+     "popularidade": 16.4188,
      "link": "https://www.themoviedb.org/tv/273207"
-    },
-    {
-     "titulo": "Apocalipse Z: Novo Mundo",
-     "tipo": "Filme",
-     "data": "2026-10-09",
-     "ano": "2026",
-     "popularidade": 13.372,
-     "link": "https://www.themoviedb.org/movie/1507696"
     },
     {
      "titulo": "A Hipótese do Amor",
      "tipo": "Filme",
      "data": "2026-09-23",
      "ano": "2026",
-     "popularidade": 12.9344,
+     "popularidade": 13.7827,
      "link": "https://www.themoviedb.org/movie/1032863"
+    },
+    {
+     "titulo": "Apocalipse Z: Novo Mundo",
+     "tipo": "Filme",
+     "data": "2026-10-09",
+     "ano": "2026",
+     "popularidade": 13.6593,
+     "link": "https://www.themoviedb.org/movie/1507696"
     },
     {
      "titulo": "Amigos Sexo e Jogos",
      "tipo": "Série",
      "data": "2026-10-16",
      "ano": "2026",
-     "popularidade": 12.8757,
+     "popularidade": 13.5586,
      "link": "https://www.themoviedb.org/tv/298550"
     }
    ]
@@ -269,55 +269,55 @@
      "tipo": "Série",
      "data": "2026-10-13",
      "ano": "2026",
-     "popularidade": 49.7496,
+     "popularidade": 51.6365,
      "link": "https://www.themoviedb.org/tv/213375"
-    },
-    {
-     "titulo": "A Imperatriz Se Casou Novamente",
-     "tipo": "Série",
-     "data": "2026-11-03",
-     "ano": "2026",
-     "popularidade": 36.2875,
-     "link": "https://www.themoviedb.org/tv/279246"
     },
     {
      "titulo": "Dragon Ball Super: Beerus",
      "tipo": "Série",
      "data": "2026-10-11",
      "ano": "2026",
-     "popularidade": 33.4041,
+     "popularidade": 34.8445,
      "link": "https://www.themoviedb.org/tv/312359"
+    },
+    {
+     "titulo": "A Imperatriz Se Casou Novamente",
+     "tipo": "Série",
+     "data": "2026-11-03",
+     "ano": "2026",
+     "popularidade": 34.1888,
+     "link": "https://www.themoviedb.org/tv/279246"
     },
     {
      "titulo": "Coven Academy",
      "tipo": "Série",
      "data": "2026-10-01",
      "ano": "2026",
-     "popularidade": 22.6533,
+     "popularidade": 21.2291,
      "link": "https://www.themoviedb.org/tv/298505"
-    },
-    {
-     "titulo": "O Diário de um Banana no Natal: Apertem os Cintos",
-     "tipo": "Filme",
-     "data": "2026-12-04",
-     "ano": "2026",
-     "popularidade": 13.9859,
-     "link": "https://www.themoviedb.org/movie/1519780"
     },
     {
      "titulo": "Amor, Doce Amor",
      "tipo": "Série",
      "data": "2026-10-07",
      "ano": "2026",
-     "popularidade": 13.8618,
+     "popularidade": 14.8627,
      "link": "https://www.themoviedb.org/tv/305551"
+    },
+    {
+     "titulo": "O Diário de um Banana no Natal: Apertem os Cintos",
+     "tipo": "Filme",
+     "data": "2026-12-04",
+     "ano": "2026",
+     "popularidade": 14.1098,
+     "link": "https://www.themoviedb.org/movie/1519780"
     },
     {
      "titulo": "Fingida",
      "tipo": "Série",
      "data": "2026-10-20",
      "ano": "2026",
-     "popularidade": 11.0379,
+     "popularidade": 11.078,
      "link": "https://www.themoviedb.org/tv/275139"
     },
     {
@@ -325,7 +325,7 @@
      "tipo": "Série",
      "data": "2026-09-08",
      "ano": "2026",
-     "popularidade": 7.9598,
+     "popularidade": 8.144,
      "link": "https://www.themoviedb.org/tv/304842"
     },
     {
@@ -333,7 +333,7 @@
      "tipo": "Série",
      "data": "2026-09-10",
      "ano": "2026",
-     "popularidade": 7.6032,
+     "popularidade": 7.796,
      "link": "https://www.themoviedb.org/tv/325755"
     },
     {
@@ -341,7 +341,7 @@
      "tipo": "Filme",
      "data": "2026-11-26",
      "ano": "2026",
-     "popularidade": 7.3452,
+     "popularidade": 6.5738,
      "link": "https://www.themoviedb.org/movie/1715686"
     },
     {
@@ -349,31 +349,31 @@
      "tipo": "Filme",
      "data": "2026-11-27",
      "ano": "2026",
-     "popularidade": 6.5345,
+     "popularidade": 6.044,
      "link": "https://www.themoviedb.org/movie/1817736"
-    },
-    {
-     "titulo": "Um Desejo de Natal em Walt Disney World",
-     "tipo": "Filme",
-     "data": "2026-11-28",
-     "ano": "2026",
-     "popularidade": 6.1951,
-     "link": "https://www.themoviedb.org/movie/1594516"
     },
     {
      "titulo": "Entre os Nossos Passos",
      "tipo": "Série",
      "data": "2026-10-05",
      "ano": "2026",
-     "popularidade": 5.6791,
+     "popularidade": 5.9961,
      "link": "https://www.themoviedb.org/tv/307106"
+    },
+    {
+     "titulo": "Um Desejo de Natal em Walt Disney World",
+     "tipo": "Filme",
+     "data": "2026-11-28",
+     "ano": "2026",
+     "popularidade": 5.845,
+     "link": "https://www.themoviedb.org/movie/1594516"
     },
     {
      "titulo": "Family Guy The Peter Clause",
      "tipo": "Filme",
      "data": "2026-11-30",
      "ano": "2026",
-     "popularidade": 5.5425,
+     "popularidade": 5.6644,
      "link": "https://www.themoviedb.org/movie/1827764"
     },
     {
@@ -381,7 +381,7 @@
      "tipo": "Série",
      "data": "2026-10-02",
      "ano": "2026",
-     "popularidade": 5.509,
+     "popularidade": 5.2392,
      "link": "https://www.themoviedb.org/tv/334888"
     }
    ]
@@ -392,11 +392,19 @@
    ],
    "itens": [
     {
+     "titulo": "Harry Potter",
+     "tipo": "Série",
+     "data": "2026-12-25",
+     "ano": "2026",
+     "popularidade": 598.3824,
+     "link": "https://www.themoviedb.org/tv/224377"
+    },
+    {
      "titulo": "Resident Evil",
      "tipo": "Filme",
      "data": "2026-09-16",
      "ano": "2026",
-     "popularidade": 71.4933,
+     "popularidade": 77.4982,
      "link": "https://www.themoviedb.org/movie/1423191"
     },
     {
@@ -404,7 +412,7 @@
      "tipo": "Série",
      "data": "2026-10-11",
      "ano": "2026",
-     "popularidade": 33.4041,
+     "popularidade": 34.8445,
      "link": "https://www.themoviedb.org/tv/312359"
     },
     {
@@ -412,7 +420,7 @@
      "tipo": "Série",
      "data": "2026-10-02",
      "ano": "2026",
-     "popularidade": 17.9841,
+     "popularidade": 18.6229,
      "link": "https://www.themoviedb.org/tv/298852"
     },
     {
@@ -420,7 +428,7 @@
      "tipo": "Filme",
      "data": "2026-09-09",
      "ano": "2026",
-     "popularidade": 16.9114,
+     "popularidade": 17.3195,
      "link": "https://www.themoviedb.org/movie/1302904"
     },
     {
@@ -428,7 +436,7 @@
      "tipo": "Série",
      "data": "2026-11-13",
      "ano": "2026",
-     "popularidade": 14.9739,
+     "popularidade": 15.2144,
      "link": "https://www.themoviedb.org/tv/305245"
     },
     {
@@ -436,7 +444,7 @@
      "tipo": "Filme",
      "data": "2026-10-28",
      "ano": "2026",
-     "popularidade": 14.9513,
+     "popularidade": 14.7054,
      "link": "https://www.themoviedb.org/movie/1496696"
     },
     {
@@ -444,47 +452,39 @@
      "tipo": "Filme",
      "data": "2026-10-31",
      "ano": "2026",
-     "popularidade": 12.4537,
+     "popularidade": 12.0912,
      "link": "https://www.themoviedb.org/movie/1813355"
-    },
-    {
-     "titulo": "Youth",
-     "tipo": "Série",
-     "data": "2026-09-21",
-     "ano": "2026",
-     "popularidade": 9.8061,
-     "link": "https://www.themoviedb.org/tv/285418"
     },
     {
      "titulo": "Line of Fire",
      "tipo": "Série",
      "data": "2026-09-21",
      "ano": "2026",
-     "popularidade": 8.316,
+     "popularidade": 8.5695,
      "link": "https://www.themoviedb.org/tv/321958"
+    },
+    {
+     "titulo": "Youth",
+     "tipo": "Série",
+     "data": "2026-09-21",
+     "ano": "2026",
+     "popularidade": 8.2934,
+     "link": "https://www.themoviedb.org/tv/285418"
     },
     {
      "titulo": "GET JIRO",
      "tipo": "Série",
      "data": "2026-10-04",
      "ano": "2026",
-     "popularidade": 7.3686,
+     "popularidade": 7.7422,
      "link": "https://www.themoviedb.org/tv/231801"
-    },
-    {
-     "titulo": "A Produtora",
-     "tipo": "Série",
-     "data": "2026-08-28",
-     "ano": "2026",
-     "popularidade": 7.0459,
-     "link": "https://www.themoviedb.org/tv/201596"
     },
     {
      "titulo": "Colisão",
      "tipo": "Série",
      "data": "2026-09-07",
      "ano": "2026",
-     "popularidade": 5.589,
+     "popularidade": 5.5356,
      "link": "https://www.themoviedb.org/tv/331033"
     },
     {
@@ -492,7 +492,7 @@
      "tipo": "Série",
      "data": "2026-09-25",
      "ano": "2026",
-     "popularidade": 5.3864,
+     "popularidade": 5.447,
      "link": "https://www.themoviedb.org/tv/288385"
     },
     {
@@ -500,16 +500,16 @@
      "tipo": "Série",
      "data": "2026-10-02",
      "ano": "2026",
-     "popularidade": 4.8968,
+     "popularidade": 5.1559,
      "link": "https://www.themoviedb.org/tv/279185"
     },
     {
-     "titulo": "Oobah Butler: Trapaças por um Futuro Melhor",
+     "titulo": "Karters",
      "tipo": "Série",
-     "data": "2026-11-22",
+     "data": "2026-12-07",
      "ano": "2026",
-     "popularidade": 4.3282,
-     "link": "https://www.themoviedb.org/tv/341164"
+     "popularidade": 4.374,
+     "link": "https://www.themoviedb.org/tv/228696"
     }
    ]
   },
@@ -523,7 +523,7 @@
      "tipo": "Série",
      "data": "2026-12-18",
      "ano": "2026",
-     "popularidade": 82.9421,
+     "popularidade": 78.4878,
      "link": "https://www.themoviedb.org/tv/296244"
     },
     {
@@ -531,7 +531,7 @@
      "tipo": "Série",
      "data": "2026-10-09",
      "ano": "2026",
-     "popularidade": 25.7042,
+     "popularidade": 28.5015,
      "link": "https://www.themoviedb.org/tv/284833"
     },
     {
@@ -539,7 +539,7 @@
      "tipo": "Série",
      "data": "2026-12-11",
      "ano": "2026",
-     "popularidade": 11.3759,
+     "popularidade": 11.6386,
      "link": "https://www.themoviedb.org/tv/255834"
     },
     {
@@ -547,7 +547,7 @@
      "tipo": "Série",
      "data": "2026-10-08",
      "ano": "2026",
-     "popularidade": 9.2123,
+     "popularidade": 10.6003,
      "link": "https://www.themoviedb.org/tv/313630"
     },
     {
@@ -555,7 +555,7 @@
      "tipo": "Filme",
      "data": "2026-09-01",
      "ano": "2026",
-     "popularidade": 8.32,
+     "popularidade": 10.3833,
      "link": "https://www.themoviedb.org/movie/1742458"
     },
     {
@@ -563,7 +563,7 @@
      "tipo": "Série",
      "data": "2026-10-06",
      "ano": "2026",
-     "popularidade": 7.4303,
+     "popularidade": 7.7282,
      "link": "https://www.themoviedb.org/tv/319800"
     },
     {
@@ -571,7 +571,7 @@
      "tipo": "Filme",
      "data": "2026-11-26",
      "ano": "2026",
-     "popularidade": 6.0961,
+     "popularidade": 6.7171,
      "link": "https://www.themoviedb.org/movie/1723884"
     },
     {
@@ -579,7 +579,7 @@
      "tipo": "Série",
      "data": "2026-10-22",
      "ano": "2026",
-     "popularidade": 5.0864,
+     "popularidade": 5.0768,
      "link": "https://www.themoviedb.org/tv/334470"
     },
     {
@@ -587,7 +587,7 @@
      "tipo": "Série",
      "data": "2026-12-10",
      "ano": "2026",
-     "popularidade": 4.8984,
+     "popularidade": 4.511,
      "link": "https://www.themoviedb.org/tv/331480"
     },
     {
@@ -595,48 +595,48 @@
      "tipo": "Filme",
      "data": "2026-10-13",
      "ano": "2026",
-     "popularidade": 4.6376,
+     "popularidade": 4.4355,
      "link": "https://www.themoviedb.org/movie/1282159"
-    },
-    {
-     "titulo": "Route 187",
-     "tipo": "Série",
-     "data": "2026-09-16",
-     "ano": "2026",
-     "popularidade": 3.8354,
-     "link": "https://www.themoviedb.org/tv/332657"
     },
     {
      "titulo": "Golden Axe",
      "tipo": "Série",
      "data": "2026-09-16",
      "ano": "2026",
-     "popularidade": 3.413,
+     "popularidade": 3.6877,
      "link": "https://www.themoviedb.org/tv/252105"
+    },
+    {
+     "titulo": "Route 187",
+     "tipo": "Série",
+     "data": "2026-09-16",
+     "ano": "2026",
+     "popularidade": 3.6019,
+     "link": "https://www.themoviedb.org/tv/332657"
     },
     {
      "titulo": "O Confronto dos Thundermans",
      "tipo": "Filme",
      "data": "2026-09-03",
      "ano": "2026",
-     "popularidade": 3.0479,
+     "popularidade": 2.7099,
      "link": "https://www.themoviedb.org/movie/1506560"
-    },
-    {
-     "titulo": "Por Um Fio",
-     "tipo": "Filme",
-     "data": "2026-10-21",
-     "ano": "2026",
-     "popularidade": 2.6036,
-     "link": "https://www.themoviedb.org/movie/1480856"
     },
     {
      "titulo": "A Elite: Rangers do Exército Americano",
      "tipo": "Série",
      "data": "2026-12-08",
      "ano": "2026",
-     "popularidade": 2.5287,
+     "popularidade": 2.5116,
      "link": "https://www.themoviedb.org/tv/341792"
+    },
+    {
+     "titulo": "Por Um Fio",
+     "tipo": "Filme",
+     "data": "2026-10-21",
+     "ano": "2026",
+     "popularidade": 1.9986,
+     "link": "https://www.themoviedb.org/movie/1480856"
     }
    ]
   },
@@ -650,7 +650,7 @@
      "tipo": "Filme",
      "data": "2026-12-14",
      "ano": "2026",
-     "popularidade": 18.6965,
+     "popularidade": 18.268,
      "link": "https://www.themoviedb.org/movie/1822888"
     },
     {
@@ -658,31 +658,47 @@
      "tipo": "Série",
      "data": "2026-10-02",
      "ano": "2026",
-     "popularidade": 9.1195,
+     "popularidade": 10.3572,
      "link": "https://www.themoviedb.org/tv/284558"
-    },
-    {
-     "titulo": "Lá na Minha Terra",
-     "tipo": "Série",
-     "data": "2026-11-09",
-     "ano": "2026",
-     "popularidade": 5.9162,
-     "link": "https://www.themoviedb.org/tv/328440"
     },
     {
      "titulo": "Sócrates Brasileiro",
      "tipo": "Série",
      "data": "2026-12-04",
      "ano": "2026",
-     "popularidade": 5.5595,
+     "popularidade": 5.8938,
      "link": "https://www.themoviedb.org/tv/343829"
+    },
+    {
+     "titulo": "Lá na Minha Terra",
+     "tipo": "Série",
+     "data": "2026-11-09",
+     "ano": "2026",
+     "popularidade": 5.343,
+     "link": "https://www.themoviedb.org/tv/328440"
+    },
+    {
+     "titulo": "Eu Não Era Louca, Era Casada",
+     "tipo": "Série",
+     "data": "2026-10-06",
+     "ano": "2026",
+     "popularidade": 3.1397,
+     "link": "https://www.themoviedb.org/tv/337035"
+    },
+    {
+     "titulo": "Verônika com K",
+     "tipo": "Série",
+     "data": "2026-10-22",
+     "ano": "2026",
+     "popularidade": 2.952,
+     "link": "https://www.themoviedb.org/tv/210224"
     },
     {
      "titulo": "Delegado",
      "tipo": "Série",
      "data": "2026-10-30",
      "ano": "2026",
-     "popularidade": 3.2114,
+     "popularidade": 2.8642,
      "link": "https://www.themoviedb.org/tv/336716"
     },
     {
@@ -690,39 +706,15 @@
      "tipo": "Série",
      "data": "2026-09-28",
      "ano": "2026",
-     "popularidade": 3.0811,
+     "popularidade": 2.6867,
      "link": "https://www.themoviedb.org/tv/336077"
-    },
-    {
-     "titulo": "Verônika com K",
-     "tipo": "Série",
-     "data": "2026-10-22",
-     "ano": "2026",
-     "popularidade": 2.9295,
-     "link": "https://www.themoviedb.org/tv/210224"
-    },
-    {
-     "titulo": "Eu Não Era Louca, Era Casada",
-     "tipo": "Série",
-     "data": "2026-10-06",
-     "ano": "2026",
-     "popularidade": 2.8757,
-     "link": "https://www.themoviedb.org/tv/337035"
-    },
-    {
-     "titulo": "Herdeira por Direito, Milionária por Vingança",
-     "tipo": "Série",
-     "data": "2026-11-03",
-     "ano": "2026",
-     "popularidade": 1.7806,
-     "link": "https://www.themoviedb.org/tv/340412"
     },
     {
      "titulo": "Sábado à Noite",
      "tipo": "Série",
      "data": "2026-12-01",
      "ano": "2026",
-     "popularidade": 1.7675,
+     "popularidade": 2.0016,
      "link": "https://www.themoviedb.org/tv/338402"
     },
     {
@@ -730,40 +722,48 @@
      "tipo": "Série",
      "data": "2026-09-15",
      "ano": "2026",
-     "popularidade": 1.6895,
+     "popularidade": 1.9115,
      "link": "https://www.themoviedb.org/tv/334021"
-    },
-    {
-     "titulo": "Bolão da Firma",
-     "tipo": "Filme",
-     "data": "2026-12-11",
-     "ano": "2026",
-     "popularidade": 1.5552,
-     "link": "https://www.themoviedb.org/movie/1614592"
-    },
-    {
-     "titulo": "Ganhei Um Amor de Natal",
-     "tipo": "Série",
-     "data": "2026-12-01",
-     "ano": "2026",
-     "popularidade": 1.4927,
-     "link": "https://www.themoviedb.org/tv/343828"
     },
     {
      "titulo": "A Clínica",
      "tipo": "Série",
      "data": "2026-11-09",
      "ano": "2026",
-     "popularidade": 1.4755,
+     "popularidade": 1.8454,
      "link": "https://www.themoviedb.org/tv/341531"
     },
     {
-     "titulo": "Flora e Donatela de A Favorita",
+     "titulo": "Herdeira por Direito, Milionária por Vingança",
      "tipo": "Série",
-     "data": "2026-10-20",
+     "data": "2026-11-03",
      "ano": "2026",
-     "popularidade": 1.3855,
-     "link": "https://www.themoviedb.org/tv/339775"
+     "popularidade": 1.6899,
+     "link": "https://www.themoviedb.org/tv/340412"
+    },
+    {
+     "titulo": "Ganhei Um Amor de Natal",
+     "tipo": "Série",
+     "data": "2026-12-01",
+     "ano": "2026",
+     "popularidade": 1.3792,
+     "link": "https://www.themoviedb.org/tv/343828"
+    },
+    {
+     "titulo": "Bolão da Firma",
+     "tipo": "Filme",
+     "data": "2026-12-11",
+     "ano": "2026",
+     "popularidade": 1.3638,
+     "link": "https://www.themoviedb.org/movie/1614592"
+    },
+    {
+     "titulo": "Ayô",
+     "tipo": "Série",
+     "data": "2026-11-20",
+     "ano": "2026",
+     "popularidade": 1.3041,
+     "link": "https://www.themoviedb.org/tv/340624"
     }
    ]
   },
@@ -777,7 +777,7 @@
      "tipo": "Série",
      "data": "2026-10-29",
      "ano": "2026",
-     "popularidade": 71.6869,
+     "popularidade": 71.5529,
      "link": "https://www.themoviedb.org/tv/292741"
     },
     {
@@ -785,7 +785,7 @@
      "tipo": "Série",
      "data": "2026-11-12",
      "ano": "2026",
-     "popularidade": 49.7915,
+     "popularidade": 52.1224,
      "link": "https://www.themoviedb.org/tv/254630"
     },
     {
@@ -793,7 +793,7 @@
      "tipo": "Série",
      "data": "2026-12-10",
      "ano": "2026",
-     "popularidade": 16.2871,
+     "popularidade": 18.4323,
      "link": "https://www.themoviedb.org/tv/343253"
     },
     {
@@ -801,31 +801,31 @@
      "tipo": "Filme",
      "data": "2026-10-09",
      "ano": "2026",
-     "popularidade": 13.6062,
+     "popularidade": 13.9814,
      "link": "https://www.themoviedb.org/movie/1288069"
-    },
-    {
-     "titulo": "O Pequeno Guerreiro",
-     "tipo": "Filme",
-     "data": "2026-11-24",
-     "ano": "2026",
-     "popularidade": 12.9669,
-     "link": "https://www.themoviedb.org/movie/1280115"
     },
     {
      "titulo": "Matchbox - O Filme",
      "tipo": "Filme",
      "data": "2026-10-05",
      "ano": "2026",
-     "popularidade": 11.4753,
+     "popularidade": 12.9599,
      "link": "https://www.themoviedb.org/movie/1148365"
+    },
+    {
+     "titulo": "O Pequeno Guerreiro",
+     "tipo": "Filme",
+     "data": "2026-11-24",
+     "ano": "2026",
+     "popularidade": 11.9839,
+     "link": "https://www.themoviedb.org/movie/1280115"
     },
     {
      "titulo": "Mayday",
      "tipo": "Filme",
      "data": "2026-09-03",
      "ano": "2026",
-     "popularidade": 8.7896,
+     "popularidade": 9.0174,
      "link": "https://www.themoviedb.org/movie/1137844"
     },
     {
@@ -833,7 +833,7 @@
      "tipo": "Série",
      "data": "2026-09-22",
      "ano": "2026",
-     "popularidade": 8.5387,
+     "popularidade": 8.9319,
      "link": "https://www.themoviedb.org/tv/250203"
     },
     {
@@ -841,7 +841,7 @@
      "tipo": "Filme",
      "data": "2026-10-02",
      "ano": "2026",
-     "popularidade": 8.3459,
+     "popularidade": 8.872,
      "link": "https://www.themoviedb.org/movie/1596303"
     },
     {
@@ -849,7 +849,7 @@
      "tipo": "Série",
      "data": "2026-09-09",
      "ano": "2026",
-     "popularidade": 7.6765,
+     "popularidade": 8.6973,
      "link": "https://www.themoviedb.org/tv/258230"
     },
     {
@@ -857,31 +857,31 @@
      "tipo": "Filme",
      "data": "2026-12-03",
      "ano": "2026",
-     "popularidade": 6.877,
+     "popularidade": 6.9214,
      "link": "https://www.themoviedb.org/movie/1801852"
-    },
-    {
-     "titulo": "Snoopy Apresenta: 12 Dias do Beagle",
-     "tipo": "Filme",
-     "data": "2026-11-12",
-     "ano": "2026",
-     "popularidade": 5.6497,
-     "link": "https://www.themoviedb.org/movie/1780407"
     },
     {
      "titulo": "Awkwafina - A Cozinheira Improvável",
      "tipo": "Série",
      "data": "2026-11-06",
      "ano": "2026",
-     "popularidade": 4.7897,
+     "popularidade": 5.2912,
      "link": "https://www.themoviedb.org/tv/306179"
+    },
+    {
+     "titulo": "Snoopy Apresenta: 12 Dias do Beagle",
+     "tipo": "Filme",
+     "data": "2026-11-12",
+     "ano": "2026",
+     "popularidade": 5.2573,
+     "link": "https://www.themoviedb.org/movie/1780407"
     },
     {
      "titulo": "A Arte de Ser Heumann",
      "tipo": "Filme",
      "data": "2026-11-06",
      "ano": "2026",
-     "popularidade": 4.0644,
+     "popularidade": 3.7572,
      "link": "https://www.themoviedb.org/movie/1050981"
     }
    ]
@@ -893,27 +893,27 @@
    ],
    "itens": [
     {
-     "titulo": "O Gatola da Cartola",
-     "tipo": "Filme",
-     "data": "2026-10-31",
-     "ano": "2026",
-     "popularidade": 83.5104,
-     "link": "https://www.themoviedb.org/movie/1117898"
-    },
-    {
      "titulo": "Frisco King",
      "tipo": "Série",
      "data": "2026-12-18",
      "ano": "2026",
-     "popularidade": 82.9421,
+     "popularidade": 78.4878,
      "link": "https://www.themoviedb.org/tv/296244"
+    },
+    {
+     "titulo": "O Gatola da Cartola",
+     "tipo": "Filme",
+     "data": "2026-10-31",
+     "ano": "2026",
+     "popularidade": 78.0634,
+     "link": "https://www.themoviedb.org/movie/1117898"
     },
     {
      "titulo": "Cara-de-Barro",
      "tipo": "Filme",
      "data": "2026-10-19",
      "ano": "2026",
-     "popularidade": 77.819,
+     "popularidade": 77.8725,
      "link": "https://www.themoviedb.org/movie/1400940"
     },
     {
@@ -921,7 +921,7 @@
      "tipo": "Filme",
      "data": "2026-10-22",
      "ano": "2026",
-     "popularidade": 66.3961,
+     "popularidade": 69.2597,
      "link": "https://www.themoviedb.org/movie/791523"
     },
     {
@@ -929,7 +929,7 @@
      "tipo": "Filme",
      "data": "2026-09-23",
      "ano": "2026",
-     "popularidade": 56.7303,
+     "popularidade": 61.7839,
      "link": "https://www.themoviedb.org/movie/1263337"
     },
     {
@@ -937,31 +937,31 @@
      "tipo": "Filme",
      "data": "2026-10-13",
      "ano": "2026",
-     "popularidade": 37.7135,
+     "popularidade": 35.9126,
      "link": "https://www.themoviedb.org/movie/1153576"
-    },
-    {
-     "titulo": "Três Horas Para Viver",
-     "tipo": "Filme",
-     "data": "2026-09-07",
-     "ano": "2026",
-     "popularidade": 33.449,
-     "link": "https://www.themoviedb.org/movie/1377237"
     },
     {
      "titulo": "Verity",
      "tipo": "Filme",
      "data": "2026-09-30",
      "ano": "2026",
-     "popularidade": 31.4475,
+     "popularidade": 35.1449,
      "link": "https://www.themoviedb.org/movie/1283515"
+    },
+    {
+     "titulo": "Três Horas Para Viver",
+     "tipo": "Filme",
+     "data": "2026-09-07",
+     "ano": "2026",
+     "popularidade": 33.6165,
+     "link": "https://www.themoviedb.org/movie/1377237"
     },
     {
      "titulo": "Outra Mamãe",
      "tipo": "Filme",
      "data": "2026-10-07",
      "ano": "2026",
-     "popularidade": 29.7703,
+     "popularidade": 31.8885,
      "link": "https://www.themoviedb.org/movie/1400837"
     },
     {
@@ -969,7 +969,7 @@
      "tipo": "Série",
      "data": "2026-10-09",
      "ano": "2026",
-     "popularidade": 25.7042,
+     "popularidade": 28.5015,
      "link": "https://www.themoviedb.org/tv/284833"
     },
     {
@@ -977,7 +977,7 @@
      "tipo": "Filme",
      "data": "2026-09-10",
      "ano": "2026",
-     "popularidade": 23.7495,
+     "popularidade": 24.4076,
      "link": "https://www.themoviedb.org/movie/1228834"
     },
     {
@@ -985,32 +985,32 @@
      "tipo": "Filme",
      "data": "2026-09-01",
      "ano": "2026",
-     "popularidade": 22.884,
+     "popularidade": 23.4368,
      "link": "https://www.themoviedb.org/movie/1101412"
-    },
-    {
-     "titulo": "Klara e o Sol",
-     "tipo": "Filme",
-     "data": "2026-10-21",
-     "ano": "2026",
-     "popularidade": 17.8819,
-     "link": "https://www.themoviedb.org/movie/858035"
-    },
-    {
-     "titulo": "O Outro Lado das Redes",
-     "tipo": "Filme",
-     "data": "2026-10-07",
-     "ano": "2026",
-     "popularidade": 17.4087,
-     "link": "https://www.themoviedb.org/movie/1281331"
     },
     {
      "titulo": "Da Magia à Sedução: Feitiço de Amor",
      "tipo": "Filme",
      "data": "2026-09-09",
      "ano": "2026",
-     "popularidade": 16.9114,
+     "popularidade": 17.3195,
      "link": "https://www.themoviedb.org/movie/1302904"
+    },
+    {
+     "titulo": "O Outro Lado das Redes",
+     "tipo": "Filme",
+     "data": "2026-10-07",
+     "ano": "2026",
+     "popularidade": 16.6737,
+     "link": "https://www.themoviedb.org/movie/1281331"
+    },
+    {
+     "titulo": "Klara e o Sol",
+     "tipo": "Filme",
+     "data": "2026-10-21",
+     "ano": "2026",
+     "popularidade": 14.7236,
+     "link": "https://www.themoviedb.org/movie/858035"
     }
    ]
   },
@@ -1024,7 +1024,7 @@
      "tipo": "Série",
      "data": "2026-10-11",
      "ano": "2026",
-     "popularidade": 33.4041,
+     "popularidade": 34.8445,
      "link": "https://www.themoviedb.org/tv/312359"
     },
     {
@@ -1032,7 +1032,7 @@
      "tipo": "Série",
      "data": "2026-10-09",
      "ano": "2026",
-     "popularidade": 27.2657,
+     "popularidade": 29.7005,
      "link": "https://www.themoviedb.org/tv/320909"
     },
     {
@@ -1040,7 +1040,7 @@
      "tipo": "Série",
      "data": "2026-10-07",
      "ano": "2026",
-     "popularidade": 19.9616,
+     "popularidade": 18.9581,
      "link": "https://www.themoviedb.org/tv/313346"
     },
     {
@@ -1048,7 +1048,7 @@
      "tipo": "Série",
      "data": "2026-10-02",
      "ano": "2026",
-     "popularidade": 17.5326,
+     "popularidade": 17.0444,
      "link": "https://www.themoviedb.org/tv/324502"
     },
     {
@@ -1056,7 +1056,7 @@
      "tipo": "Série",
      "data": "2026-10-05",
      "ano": "2026",
-     "popularidade": 13.0282,
+     "popularidade": 12.3914,
      "link": "https://www.themoviedb.org/tv/313068"
     },
     {
@@ -1064,80 +1064,80 @@
      "tipo": "Série",
      "data": "2026-10-03",
      "ano": "2026",
-     "popularidade": 12.3315,
+     "popularidade": 10.7312,
      "link": "https://www.themoviedb.org/tv/285899"
-    },
-    {
-     "titulo": "Magic Repo Man: Dumped by My Party, I'll Cash In With a Cute Support Fairy to Become the Strongest!",
-     "tipo": "Série",
-     "data": "2026-10-04",
-     "ano": "2026",
-     "popularidade": 10.7141,
-     "link": "https://www.themoviedb.org/tv/333622"
-    },
-    {
-     "titulo": "Magic Knight Rayearth",
-     "tipo": "Série",
-     "data": "2026-10-07",
-     "ano": "2026",
-     "popularidade": 10.5251,
-     "link": "https://www.themoviedb.org/tv/303272"
-    },
-    {
-     "titulo": "The World's Strongest Witch",
-     "tipo": "Série",
-     "data": "2026-10-07",
-     "ano": "2026",
-     "popularidade": 10.4358,
-     "link": "https://www.themoviedb.org/tv/321518"
-    },
-    {
-     "titulo": "Magical Explorer",
-     "tipo": "Série",
-     "data": "2026-10-04",
-     "ano": "2026",
-     "popularidade": 10.1354,
-     "link": "https://www.themoviedb.org/tv/335194"
     },
     {
      "titulo": "So What's Wrong with Getting Reborn as a Goblin?",
      "tipo": "Série",
      "data": "2026-10-05",
      "ano": "2026",
-     "popularidade": 10.033,
+     "popularidade": 10.6398,
      "link": "https://www.themoviedb.org/tv/316694"
+    },
+    {
+     "titulo": "Magical Explorer",
+     "tipo": "Série",
+     "data": "2026-10-04",
+     "ano": "2026",
+     "popularidade": 10.6148,
+     "link": "https://www.themoviedb.org/tv/335194"
+    },
+    {
+     "titulo": "Magic Knight Rayearth",
+     "tipo": "Série",
+     "data": "2026-10-07",
+     "ano": "2026",
+     "popularidade": 10.5474,
+     "link": "https://www.themoviedb.org/tv/303272"
+    },
+    {
+     "titulo": "Magic Repo Man: Dumped by My Party, I'll Cash In With a Cute Support Fairy to Become the Strongest!",
+     "tipo": "Série",
+     "data": "2026-10-04",
+     "ano": "2026",
+     "popularidade": 10.1515,
+     "link": "https://www.themoviedb.org/tv/333622"
     },
     {
      "titulo": "Romelia War Chronicle",
      "tipo": "Série",
      "data": "2026-10-05",
      "ano": "2026",
-     "popularidade": 9.273,
+     "popularidade": 9.7688,
      "link": "https://www.themoviedb.org/tv/305313"
+    },
+    {
+     "titulo": "The World's Strongest Witch",
+     "tipo": "Série",
+     "data": "2026-10-07",
+     "ano": "2026",
+     "popularidade": 9.7419,
+     "link": "https://www.themoviedb.org/tv/321518"
     },
     {
      "titulo": "PSYREN",
      "tipo": "Série",
      "data": "2026-10-05",
      "ano": "2026",
-     "popularidade": 9.0994,
+     "popularidade": 9.2413,
      "link": "https://www.themoviedb.org/tv/297903"
     },
     {
-     "titulo": "Dandivine",
+     "titulo": "The Vermilion Mask",
      "tipo": "Série",
-     "data": "2026-10-08",
+     "data": "2026-10-10",
      "ano": "2026",
-     "popularidade": 8.6477,
-     "link": "https://www.themoviedb.org/tv/323937"
+     "popularidade": 9.2168,
+     "link": "https://www.themoviedb.org/tv/295420"
     },
     {
-     "titulo": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
+     "titulo": "The Cold Sato-san is Only Sweet to Me",
      "tipo": "Série",
-     "data": "2026-10-04",
+     "data": "2026-10-06",
      "ano": "2026",
-     "popularidade": 7.9377,
-     "link": "https://www.themoviedb.org/tv/303060"
+     "popularidade": 8.6939,
+     "link": "https://www.themoviedb.org/tv/316891"
     }
    ]
   }
